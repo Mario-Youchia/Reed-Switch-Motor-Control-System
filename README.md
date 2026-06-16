@@ -8,7 +8,7 @@ The project uses a rotating disk, magnetic sensing, a motor driver, an Arduino U
 
 ### Hardware Prototype
 
-![Hardware prototype](public/images/projects//home/mario-youchia/Downloads/Reed-Switch-Motor-Control-System-github-ready/Reed-Switch-Motor-Control-System/public/images/projects/reed-switch-motor-control-system/hardware-prototype.png)
+![Hardware prototype](/public/images/projects//home/mario-youchia/Downloads/Reed-Switch-Motor-Control-System-github-ready/Reed-Switch-Motor-Control-System/public/images/projects/reed-switch-motor-control-system/hardware-prototype.png)
 
 ### Mechanical Setup
 
