@@ -20,17 +20,17 @@ The project uses a rotating disk, magnetic sensing, a motor driver, an Arduino U
 
 ### Electronics and Control
 
-![Wiring diagram](public/images/projects//home/mario-youchia/Downloads/Reed-Switch-Motor-Control-System-github-ready/Reed-Switch-Motor-Control-System/public/images/projects/reed-switch-motor-control-system/wiring-diagram.png)
+![Wiring diagram](public/images/projects/reed-switch-motor-control-system/wiring-diagram.png)
 
-![Electric circuit schematic](public/images/projects//home/mario-youchia/Downloads/Reed-Switch-Motor-Control-System-github-ready/Reed-Switch-Motor-Control-System/public/images/projects/reed-switch-motor-control-system/electric-circuit-schematic.png)
+![Electric circuit schematic](public/images/projects/reed-switch-motor-control-system/electric-circuit-schematic.png)
 
-![Complete circuit photo](public/images/projects//home/mario-youchia/Downloads/Reed-Switch-Motor-Control-System-github-ready/Reed-Switch-Motor-Control-System/public/images/projects/reed-switch-motor-control-system/complete-circuit-photo.jpeg)
+![Complete circuit photo](public/images/projects/reed-switch-motor-control-system/complete-circuit-photo.jpeg)
 
 ### Mobile Interface and Modeling
 
-![Mobile app connected screen](public/images/projects//home/mario-youchia/Downloads/Reed-Switch-Motor-Control-System-github-ready/Reed-Switch-Motor-Control-System/public/images/projects/reed-switch-motor-control-system/mobile-app-connected-screen.jpg)
+![Mobile app connected screen](public/images/projects/reed-switch-motor-control-system/mobile-app-connected-screen.jpg)
 
-![PWM voltage data table](public/images/projects//home/mario-youchia/Downloads/Reed-Switch-Motor-Control-System-github-ready/Reed-Switch-Motor-Control-System/public/images/projects/reed-switch-motor-control-system/pwm-voltage-data-table.png)
+![PWM voltage data table](public/images/projects/reed-switch-motor-control-system/pwm-voltage-data-table.png)
 
 ## Project Overview
 
