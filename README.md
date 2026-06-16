@@ -8,15 +8,15 @@ The project uses a rotating disk, magnetic sensing, a motor driver, an Arduino U
 
 ### Hardware Prototype
 
-![Hardware prototype](/public/images/projects//home/mario-youchia/Downloads/Reed-Switch-Motor-Control-System-github-ready/Reed-Switch-Motor-Control-System/public/images/projects/reed-switch-motor-control-system/hardware-prototype.png)
+![Hardware prototype](public/images/projects/reed-switch-motor-control-system/hardware-prototype.png)
 
 ### Mechanical Setup
 
-![Setup design perspective render](public/images/projects//home/mario-youchia/Downloads/Reed-Switch-Motor-Control-System-github-ready/Reed-Switch-Motor-Control-System/public/images/projects/reed-switch-motor-control-system/setup-design-perspective-render.png)
+![Setup design perspective render](public/images/projects/reed-switch-motor-control-system/setup-design-perspective-render.png)
 
-![Setup design front render](public/images/projects//home/mario-youchia/Downloads/Reed-Switch-Motor-Control-System-github-ready/Reed-Switch-Motor-Control-System/public/images/projects/reed-switch-motor-control-system/setup-design-front-render.png)
+![Setup design front render](public/images/projects/reed-switch-motor-control-system/setup-design-front-render.png)
 
-![Rotating disk render](public/images/projects//home/mario-youchia/Downloads/Reed-Switch-Motor-Control-System-github-ready/Reed-Switch-Motor-Control-System/public/images/projects/reed-switch-motor-control-system/rotating-disk-render.png)
+![Rotating disk render](public/images/projects/reed-switch-motor-control-system/rotating-disk-render.png)
 
 ### Electronics and Control
 
