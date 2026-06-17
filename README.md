@@ -1,8 +1,6 @@
 # Reed Switch Motor Control System
 
-A motor-control and electromagnetic sensing project that combines a reed-switch sensing setup, Arduino-based control, RemoteXY mobile interface, L298N motor-driver modeling, and SolidWorks mechanical design.
-
-The project uses a rotating disk, magnetic sensing, a motor driver, an Arduino UNO, Bluetooth control, component holders, and a simple display interface to build and document a controlled motor setup.
+This is a project that combines reed-switch sensing using a rotating disk and magnetic sensing, Arduino UNO control, RemoteXY mobile interface, Bluetooth control, L298N motor-driver modeling, SolidWorks mechanical design for motor-control and electromagnetic sensing, and a simple display interface.
 
 ## Preview
 
@@ -32,12 +30,6 @@ The project uses a rotating disk, magnetic sensing, a motor driver, an Arduino U
 
 ![PWM voltage data table](public/images/projects/reed-switch-motor-control-system/pwm-voltage-data-table.png)
 
-## Project Overview
-
-The project combines electromagnetic sensing, motor control, circuit wiring, mobile control, and mechanical design. The hardware concept uses an Arduino UNO, Bluetooth communication, an L298N motor driver, and a reed-switch / magnetic sensing arrangement.
-
-A SolidWorks assembly was prepared for the physical setup, including a rotating disk, support parts, and component holders. The CAD package keeps the available usable files after removing corrupted or empty references.
-
 ## Code
 
 The final Arduino code is in:
@@ -46,21 +38,19 @@ The final Arduino code is in:
 code/arduino/reed-switch-motor/
 ```
 
-The code includes RemoteXY mobile control, motor-driver output control, and display output. The PWM calculation was revised so the slider percentage is converted using floating-point division.
+The code includes RemoteXY mobile control, motor-driver output control, and display output.
 
 ## L298N Motor Driver Modeling
 
-The valid L298N modeling notebook and CSV are in:
+Modeling of the motor-driver L298N voltage behavior can be found in:
 
 ```text
 code/modeling/
 ```
 
-The notebook models the motor-driver voltage behavior and was kept from the complete valid version in the source archive.
-
 ## CAD and Fabrication
 
-The mechanical CAD package is hosted separately on GrabCAD:
+The mechanical CAD package is hosted on GrabCAD:
 
 https://grabcad.com/library/reed-switch-motor-control-system-1
 
